@@ -1,1 +1,1 @@
-Welcome to the choices-choices-justify-your-tech-stack wiki!
+In deze leertaak doe ik onderzoek naar de gebruiksvriendelijkheid van de gridsome als framework en contentful als headless cms. Ik zal voornamelijk kijken naar de voordelen van de technieken en naar de experiences van de user, developer & content management.
