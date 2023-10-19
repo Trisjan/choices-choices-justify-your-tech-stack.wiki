@@ -25,3 +25,7 @@ Als 2de koos ik Gatsby. De reden dat ik voor Gatsby koos is omdat ik een framewo
 ### Mijn 3de keuze (Gridsome)
 Ik had hoge verwachtingen met gridsome maar helaas kon ik hem maar niet werkend krijgen bij de installatie. Ik besloot dus deze ook achter wegen te laten
 ![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/00462559-10cb-4f78-ad4a-17583f108ea4)
+
+Fixes
+- https://stackoverflow.com/questions/4492979/error-git-is-not-recognized-as-an-internal-or-external-command
+- https://www.sharepointdiary.com/2014/03/fix-for-powershell-script-cannot-be-loaded-because-running-scripts-is-disabled-on-this-system.html
