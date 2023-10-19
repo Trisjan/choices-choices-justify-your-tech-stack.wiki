@@ -13,7 +13,10 @@ Voor deze leertaak zal ik een grondig onderzoek voeren voor de gekozen framework
 - Content Management eXperience
 
 ## Welke framework heb ik gekozen?
-Ik heb gekozen voor de framework Gridsome en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](https://jamstack.com/generators/)) die we tijdens de les kregen.
+Ik heb gekozen voor de framework Gridsome en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](https://jamstack.com/generators/)) die we tijdens de les kregen. Dit heb ik in overleg gedaan met mijn oba team zodat ik niet dezelfde technieken gebruik en wij van elkaars bevindingen kunnen leren.
+
+<img src="https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/03cb35af-62ec-468f-8848-d6db1cced7c2" width="75%">
+
 
 ## Waarom heb ik voor gridsome en contentful gekozen?
 ### Mijn eerste keuze (React)
