@@ -11,4 +11,4 @@ Voor deze leertaak zal ik een grondig onderzoek voeren voor de gekozen framework
 - Content Management eXperience
 
 ## Welke framework heb ik gekozen?
-Ik heb gekozen voor de framework Gridsome en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](jamstack.com)) die we tijdens de les kregen.
+Ik heb gekozen voor de framework Gridsome en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](https://jamstack.com/generators/)) die we tijdens de les kregen.
