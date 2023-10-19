@@ -21,3 +21,7 @@ Tijdens de start van deze sprint kon ik geen keuze maken in framework. Ik wilde 
 
 ### Mijn 2de keuze (Gatsby)
 Als 2de koos ik Gatsby. De reden dat ik voor Gatsby koos is omdat ik een framework wou die geschreven was in javascript. De eerste die opkwam was next.js maar die was toen destijds al gekozen door een teamlid van oba dus koos ik voor Gatsby die als 2de stond. Daarna probeerde ik Gatsby uit samen met contentful. Ik had gatsby wel lokaal draaien maar ik kon hem niet conecten met contentful. Ik probeerde daarna de documentatie te lezen en had toen een minor breakdown en koos ervoor om alsnog een andere framework te gebruiken.
+
+### Mijn 3de keuze (Gridsome)
+Ik had hoge verwachtingen met gridsome maar helaas kon ik hem maar niet werkend krijgen bij de installatie. Ik besloot dus deze ook achter wegen te laten
+![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/00462559-10cb-4f78-ad4a-17583f108ea4)
