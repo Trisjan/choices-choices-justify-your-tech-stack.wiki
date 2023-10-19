@@ -12,3 +12,8 @@ Voor deze leertaak zal ik een grondig onderzoek voeren voor de gekozen framework
 
 ## Welke framework heb ik gekozen?
 Ik heb gekozen voor de framework Gridsome en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](https://jamstack.com/generators/)) die we tijdens de les kregen.
+
+## Waarom heb ik voor deze framework en cms gekozen?
+Tijdens de start van deze sprint kon ik geen keuze maken in framework. Ik wilde eerst voor React gaan maar ik kreeg van 2 docenten te horen dat ze react persoonlijk geen goede framework vinden. Daarnaast vroeg ik een goede vriend van me die zelf ook developer is wat hij van react vond en uit zijn reactie was te lezen dat react niet makkelijk te leren is in een periode van 3 weken. 
+
+<img src="https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/f7b1979a-5d65-4261-9746-c7251a389b44" width=80%>
