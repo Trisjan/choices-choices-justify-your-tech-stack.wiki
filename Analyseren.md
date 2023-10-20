@@ -12,6 +12,8 @@ Voor deze leertaak zal ik een grondig onderzoek voeren voor de gekozen framework
 - Developer eXperience
 - Content Management eXperience
 
+# Gridsome
+
 ## Welke framework heb ik gekozen?
 Ik heb gekozen voor de framework Gridsome en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](https://jamstack.com/generators/)) die we tijdens de les kregen. Dit heb ik in overleg gedaan met mijn oba team zodat ik niet dezelfde technieken gebruik en wij van elkaars bevindingen kunnen leren.
 
@@ -34,3 +36,16 @@ Ik had hoge verwachtingen met gridsome maar helaas kon ik hem maar niet werkend 
 Fixes
 - https://stackoverflow.com/questions/4492979/error-git-is-not-recognized-as-an-internal-or-external-command
 - https://www.sharepointdiary.com/2014/03/fix-for-powershell-script-cannot-be-loaded-because-running-scripts-is-disabled-on-this-system.html
+
+# Contentful (headless cms)
+## Code/design review 20-10
+### Content management eXperience
+Arexan:
+
+`Ik vond het overzichtelijk. Ik vond het eerst lastig maar nadat ik er dieper in dook begon het allemaal te klikken. Ook is er genoeg documentatie.`
+
+Yousra:
+
+`Het is erg overzichtelijk en je kan een ai vragen om je datamodel te ontwerpen voor je. Daarnaast is alles ook makkelijk te vinden.`
+
+### Data structuur
