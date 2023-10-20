@@ -48,4 +48,13 @@ Yousra:
 
 `Het is erg overzichtelijk en je kan een ai vragen om je datamodel te ontwerpen voor je. Daarnaast is alles ook makkelijk te vinden.`
 
+### Developer eXperience
+Arexan: 
+
+`Het heeft een learning curve. Maar daarnaast is het makkelijk om te leren`
+
+Yousra:
+
+``
+
 ### Data structuur
