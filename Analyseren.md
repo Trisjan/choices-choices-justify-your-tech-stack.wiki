@@ -12,15 +12,13 @@ Voor deze leertaak zal ik een grondig onderzoek voeren voor de gekozen framework
 - Developer eXperience
 - Content Management eXperience
 
-# Gridsome
-
-## Welke framework heb ik gekozen?
-Ik heb gekozen voor de framework Gridsome en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](https://jamstack.com/generators/)) die we tijdens de les kregen. Dit heb ik in overleg gedaan met mijn oba team zodat ik niet dezelfde technieken gebruik en wij van elkaars bevindingen kunnen leren.
+# Welke framework heb ik gekozen?
+Ik heb gekozen voor de framework Gatsby en Contentful als headless cms. Dit heb ik gedaan doormiddel van de aanbevolen website ([Jamstack](https://jamstack.com/generators/)) die we tijdens de les kregen. Dit heb ik in overleg gedaan met mijn oba team zodat ik niet dezelfde technieken gebruik en wij van elkaars bevindingen kunnen leren.
 
 <img src="https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/03cb35af-62ec-468f-8848-d6db1cced7c2" width="75%">
 
 
-## Waarom heb ik voor gridsome en contentful gekozen?
+## Waarom heb ik voor gatsby en contentful gekozen?
 ### Mijn eerste keuze (React)
 Tijdens de start van deze sprint kon ik geen keuze maken in framework. Ik wilde eerst voor React gaan maar ik kreeg van Justus en Cyd te horen gekregen dat zij React persoonlijk geen goede framework vinden. Daarnaast vroeg ik een goede vriend van me die zelf ook developer is wat hij van react vond en uit zijn reactie was te lezen dat react niet makkelijk te leren is in een periode van 3 weken. 
 
@@ -37,9 +35,89 @@ Fixes
 - https://stackoverflow.com/questions/4492979/error-git-is-not-recognized-as-an-internal-or-external-command
 - https://www.sharepointdiary.com/2014/03/fix-for-powershell-script-cannot-be-loaded-because-running-scripts-is-disabled-on-this-system.html
 
-# Contentful (headless cms)
-## Code/design review 20-10
-### Content management eXperience
+
+### Mijn 4de/uiteindelijke keuze (Gatsby)
+Ik besloot terug te gaan naar gatsby omdat ik een bij het installeren van Gridsome een error kreeg bij de `npm install` fase. Het kwam erop neer dat ik python moest downloaden en uiteindelijk gaf hij weer een error aan dat hij python niet kon vinden. Echter lukte het me nu wel om Gatsby op te zetten met contentful. Ik heb [de documentatie](https://www.gatsbyjs.com/docs/quick-start/) gelezen en rustig door genomen om het dit keer wel werkend te krijgen. Ik heb wel de bovenstaande fixes moeten uitvoeren om de install van gatsby werkend te krijgen.
+
+## Gatsby
+Voor Gatsby heb ik een onderzoek gedaan om een inzicht te krijgen op waarom dit een framework is die bij mij past en waarom ik mij hierin zal verdiepen.
+
+### Voordelen van Gatsby
+Gatsby is een populaire webontwikkelingsframework en statische site-generator die wordt gebruikt om snelle, efficiënte, en hoogwaardige websites en webtoepassingen te bouwen. Hier zijn een aantal voordelen van Gatsby:
+
+1. Snelheid en Prestaties: Gatsby genereert statische HTML-bestanden die kunnen worden geleverd via een Content Delivery Network (CDN). Dit resulteert in extreem snelle laadtijden en een soepele gebruikerservaring.
+
+2. SEO-vriendelijkheid: Gatsby is geoptimaliseerd voor zoekmachines (SEO). De statische aard van de sites, gecombineerd met de mogelijkheid om metadata en SEO-tags te beheren, helpt bij het bereiken van een betere rangschikking in zoekmachines.
+
+3. Veiligheid: Gatsby is inherent veilig omdat het geen serverlogica bevat. Dit vermindert het risico van beveiligingsproblemen en kwetsbaarheden.
+
+4. Makkelijk in Gebruik: Gatsby is toegankelijk voor ontwikkelaars van verschillende niveaus. Het maakt gebruik van moderne webtechnologieën zoals React en GraphQL, en het heeft een vriendelijke en actieve community.
+
+5. Statische Site-generator: Gatsby maakt het eenvoudig om statische websites te genereren, maar het kan ook worden uitgebreid om dynamische functies toe te voegen wanneer dat nodig is.
+
+6. Flexibiliteit en Modulariteit: Gatsby maakt gebruik van een plugin-systeem waarmee je functies en bronnen kunt toevoegen, zoals afbeeldingen, content management systemen (CMS), e-commerce, en meer. Hierdoor kun je je website aanpassen aan je behoeften.
+
+7. Offline-ondersteuning (PWA): Gatsby genereert Progressive Web Apps (PWAs) die offline kunnen werken en een app-achtige ervaring bieden voor gebruikers.
+
+8. Grote Gemeenschap en Ecosysteem: Gatsby heeft een actieve gemeenschap en een uitgebreid ecosysteem van plugins en starters die de ontwikkeling versnellen.
+
+9. Automatische Code-splitting: Gatsby kan je website automatisch opsplitsen in kleine, geoptimaliseerde JavaScript-bestanden, wat de laadtijd van je site verder verbetert.
+
+10. Uitstekende Documentatie: Gatsby wordt ondersteund door uitgebreide documentatie en tutorials, waardoor het gemakkelijk is om aan de slag te gaan en te leren.
+
+11. Schaalbaarheid: Gatsby is geschikt voor zowel kleine blogs als grote e-commerce websites en kan goed omgaan met hoge verkeersbelasting.
+
+12. Hostingopties: Je kunt Gatsby-sites hosten op verschillende platforms, waaronder Netlify, Vercel, GitHub Pages, AWS, en meer.
+
+`bron: chatgpt`
+
+## Developer eXperience
+Ik heb een zelf onderzoek gedaan naar de voordelen als developer zijnde met het gebruik van Gatsby. Dit zijn mijn bevindingen.
+
+1. Gatsby Cloud - dit is aangepaste cloud-infrastructuur voor het bouwen van Gatsby-sites die vier handige dingen biedt:
+- Incrementele Builds - 1000 keer snellere builds.
+Dit betekent dat het proces van het bouwen van je website veel sneller is.
+- Real-time Voorbeelden van een CMS - je kunt wijzigingen vanuit je CMS in real-time bekijken. Hierdoor maak je geen fouten bij het publiceren van inhoudsupdates.
+Dit betekent dat je wijzigingen in de inhoud meteen kunt zien terwijl je eraan werkt, zodat je zeker weet hoe je website eruit zal zien.
+- Voorbeelden van Implementatie - ontwikkelaars kunnen updates bekijken in de context van de hele website voordat ze de code samenvoegen.
+Dit betekent dat je kunt zien hoe je updates eruit zullen zien op je live website voordat je ze daadwerkelijk publiceert.
+- Lighthouse Rapporten - je kunt automatisch gegenereerde rapporten bekijken over de prestaties van de site, de beste praktijken en de toegankelijkheid.
+Dit betekent dat je inzicht krijgt in hoe goed je website presteert en waar er verbeteringen nodig zijn.
+
+2. Moderne workflow - GatsbyJS volgt de nieuwste webstandaarden en technologieën, waaronder React, GraphQL en Webpack. Daarom zijn de beste functies van React en GraphQL beschikbaar voor GatsbyJS-ontwikkelaars.
+Dit betekent dat je kunt profiteren van moderne webtechnologieën om je website te bouwen.
+
+3. Out-of-the-box-prestaties - websites en apps gebouwd op Gatsby zijn standaard goed presterend, dus ontwikkelaars hoeven geen extra plugins of extensies te installeren.
+Dit betekent dat je website snel zal laden en soepel zal werken zonder veel extra werk.
+
+4. Makkelijk te leren - vooral voor degenen die een goede kennis hebben van JavaScript.
+Dit betekent dat als je JavaScript begrijpt, je Gatsby vrij snel kunt oppakken.
+
+5. Uitstekende documentatie - de documentatie is goed gestructureerd en gemakkelijk te gebruiken, zoals je zelf kunt zien op de officiële website van Gatsby. Dit helpt veel bij het leren van Gatsby en het benutten van zijn volledige potentieel.
+Dit betekent dat je gedetailleerde instructies en informatie kunt vinden om je te helpen bij het gebruik van Gatsby.
+
+6. Actieve community - de populariteit van Gatsby groeit, en daarmee ook de community. Als je een probleem hebt, is er een kans dat iemand het al heeft opgelost of je ermee zal helpen.
+Dit betekent dat je ondersteuning kunt vinden en vragen kunt stellen aan andere Gatsby-gebruikers.
+
+7. Toegang tot het Gatsby-ecosysteem - plugins, starters, boilerplates en React-pakketten versnellen de ontwikkeling.
+Dit betekent dat je extra functionaliteit kunt toevoegen aan je website met bestaande uitbreidingen.
+
+8. Geweldige ontwikkelaarservaring - Gatsby geeft je een ultieme webontwikkelingservaring vanwege al deze genoemde voordelen.
+Dit betekent dat je efficiënt en met plezier aan je website kunt werken.
+
+9. Meerdere gegevensbronnen - Gatsby maakt het mogelijk om een willekeurig aantal verschillende gegevensbestanden lokaal te gebruiken en gegevens uit externe bronnen te halen, zoals WordPress, Medium, enzovoort. Met andere woorden, vanuit elke bron met een beschikbare API.
+Dit betekent dat je gegevens van verschillende bronnen kunt combineren en gebruiken op je website.
+
+In het kort, Gatsby biedt een reeks voordelen waardoor het gemakkelijk is om snelle, goed presterende websites te bouwen met een uitstekende ontwikkelaarservaring.
+
+### Eigen ervaring
+
+
+## Contentful (headless cms)
+Ik koos voor Contentful omdat ik 
+
+# Code/design review 20-10
+## Content management eXperience
 Arexan:
 
 `Ik vond het overzichtelijk. Ik vond het eerst lastig maar nadat ik er dieper in dook begon het allemaal te klikken. Ook is er genoeg documentatie.`
