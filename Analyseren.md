@@ -187,7 +187,14 @@ bron: chatgpt
 ## Developer eXperience
 
 ### Eigen ervaring
-Het koppelen van Contentful met Gatsby was vrij eenvoudig. Bij het opzetten van een Gatsby project werd er me gevraagd of ik 
+Het koppelen van Contentful met Gatsby was vrij eenvoudig. Bij het opzetten van een Gatsby project werd er me gevraagd of ik een cms gebruik en dan kon ik kiezen welke ik gebruikte.
+
+![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/dc13d7f4-bc6a-4403-a9d0-d8f44bdf3c84)
+
+Even later werd er gevraagd om de spaceId en accessToken. Deze waren simpel te vinden op Contentful als je een space had aangemaakt en een token hebt gecreëerd.
+
+![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/dc1620c7-d5e8-4203-bdcf-b8cc549fc2c9)
+
 
 ***
 
