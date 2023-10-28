@@ -195,6 +195,22 @@ Even later werd er gevraagd om de spaceId en accessToken. Deze waren simpel te v
 
 ![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/dc1620c7-d5e8-4203-bdcf-b8cc549fc2c9)
 
+Na het configureren van Gatsby met Contentful runde ik `npm run develop` in de terminal en daarbij kreeg ik 2 linkjes.
+- `http://localhost:8000/`
+- `http://localhost:8000/___graphql`
+
+![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/7b6a5d51-cc00-47d2-a889-1463a8090319)
+
+Nadat je de url met "___graphql" opent krijg je een soortgelijke api playground zoals in hygraph te zien waarbij je queries kan genereren.
+
+![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/c4d73246-c304-4dd8-a9be-583844d3e6e3)
+
+Deze query neem je vervolgens mee in je code en zet het in een variabele
+
+![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/50db7598-5aa4-4d2f-9099-6397b56fe11c)
+
+Ve
+
 
 ***
 
