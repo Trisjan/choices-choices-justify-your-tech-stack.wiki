@@ -156,6 +156,9 @@ Contentful is de headless cms waar ik voor gekozen heb. De reden van mijn keuze 
 
 ![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/80db5cb7-a3c6-4486-9249-8397e051d9de)
 
+## Waar ga ik tegen aanlopen bij contentful?
+Van wat ik als eerst heb gezien van contentful is dat het dus heel erg op hygraph lijkt. Het lijkt mij voornamelijk een uitdaging om opnieuw een cms omgeving te moeten verkennen en eigen te maken net nadat ik hygraph een beetje onder de knie krijg. Daarnaast weet ik nog niet hoe het koppelen van contentful met gatsby werkt.
+
 ## Voordelen van Contentful
 1. API-Gerichte Benadering: Contentful is ontworpen met de nadruk op eenvoudige toegang tot content voor allerlei apparaten of platformen. Hiermee kun je websites, mobiele apps en andere digitale ervaringen bouwen die content van Contentful kunnen gebruiken via hun toegankelijke systeem.
 
