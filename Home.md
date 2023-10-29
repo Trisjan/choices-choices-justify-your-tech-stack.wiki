@@ -1,1 +1,1 @@
-In deze leertaak doe ik onderzoek naar de gebruiksvriendelijkheid van de gridsome als framework en contentful als headless cms. Ik zal voornamelijk kijken naar de voordelen van de technieken en naar de experiences van de user, developer & content management.
+In deze leertaak doe ik onderzoek naar de gebruiksvriendelijkheid van de gatsby als framework en contentful als headless cms. Ik zal voornamelijk kijken naar de voordelen van de technieken en naar de experiences van de user, developer & content management.
