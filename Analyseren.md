@@ -44,6 +44,11 @@ Ik besloot terug te gaan naar gatsby omdat ik een bij het installeren van Gridso
 # Gatsby
 Voor Gatsby heb ik een onderzoek gedaan om een inzicht te krijgen op waarom dit een framework is die bij mij past en waarom ik mij hierin zal verdiepen.
 
+## Waar ga ik tegen aanlopen bij het leren/gebruiken van Gatsby?
+Om met een nieuwe framework te moeten werken en deze te moeten leren zal een hoop met zich meebrengen. Zelf ben ik niet goed in het in mijn eentje uitvogelen van zulke technieken.
+
+Het geen wat ik super uitdagend vind is dat ik voor het eerst met react zal werken. Gatsby is een framework gemaakt in de library van react. Het word dus heel wat documentatie bestuderen. Ook is react heel erg javascript oriented en dat vind ik nog steeds een lastige taal in de frontend omdat het bijna lijkt op backend.
+
 ## Voordelen van Gatsby
 Gatsby is een populaire webontwikkelingsframework en statische site-generator die wordt gebruikt om snelle, efficiënte, en hoogwaardige websites en webtoepassingen te bouwen. Hier zijn een aantal voordelen van Gatsby:
 
