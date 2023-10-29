@@ -209,8 +209,15 @@ Deze query neem je vervolgens mee in je code en zet het in een variabele
 
 ![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/50db7598-5aa4-4d2f-9099-6397b56fe11c)
 
-Ve
+Ik vind dit best gemakkelijk om te gebruiken want het lijkt net als hoe we het deden bij sveltekit alleen zet je de query in het zelfde bestand en niet in een bestand die server side is.
 
+
+## Content Management eXperience
+
+### Eigen ervaring
+De content management experience was naar mijn mening niet super ingewikkeld en simpel. Het is een normale headless cms met een logische opbouw van een data model in de praktijk. Zelf heb ik eerder met hygraph en prismic gewerkt en het leek naar mijn mening het meeste op hygpraph en zelf vond ik hygraph ook simpel te gebruiken.
+
+Alles lijkt op elkaar behalve dat ze soms andere namen gebruiken voor bepaalde items in de cms. In hygraph moest je een soort repo aanmaken en in contentful noemen ze dat een space
 
 ***
 
