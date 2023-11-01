@@ -144,7 +144,8 @@ Gebruik react-helmet-componenten om metadata voor je website in te stellen, en v
 
 Met Gatsby is het eenvoudig om dergelijke gegevens toe te voegen - je kunt react-helmet gebruiken, die is ingebed in de paginakop of paginabody.
 
-5. Betere gebruikerservaring - al deze genoemde punten maken Gatsby-websites zorgen voor een betere gebruikerservaring. En een geweldige UX gaat niet alleen over prestaties of snelheid - het gaat over het creëren van op maat gemaakte ervaringen die toegankelijk zijn voor iedereen, gemakkelijk te navigeren zijn en visueel aantrekkelijk zijn
+#### Conclusie
+Al deze genoemde punten maken Gatsby-websites zorgen voor een betere gebruikerservaring. En een geweldige UX gaat niet alleen over prestaties of snelheid. Het gaat over het creëren van websites die toegankelijk zijn voor iedereen, gemakkelijk te navigeren zijn en visueel aantrekkelijk zijn
 
 bron: [pagepro](https://pagepro.co/blog/gatsby-pros-and-cons/#pros-of-gatsby-for-marketers)
 
@@ -231,6 +232,9 @@ De content management experience was naar mijn mening niet super ingewikkeld en 
 
 Alles lijkt op elkaar behalve dat ze soms andere namen gebruiken voor bepaalde items in de cms. In hygraph moest je een soort repo aanmaken en in contentful noemen ze dat een space
 
+#### Conclusie
+Ik raad het zeker aan om contentful als headless cms te gebruiken. Als je zo'n omgeving nog niet kent zal dan heeft het wel een learning curve. Anders
+
 ***
 
 # Code/design review 20-10
@@ -252,4 +256,8 @@ Yousra:
 
 ``
 
-### Data structuur
+# Presenteer je bevindingen
+Op de dag van 1 November heb ik mijn techstack mogen presenteren aan de squad. Hierbij heb ik mijn bevindingen laten zien en verteld aan mijn mede studenten. Het was een spannende en leerzame ervaring.
+
+<img src="https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/47d63c11-6a28-4e93-8a98-3ff7fb0e3888" width="50%">
+
