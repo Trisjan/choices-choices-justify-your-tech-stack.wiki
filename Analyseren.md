@@ -115,6 +115,7 @@ Dit betekent dat je efficiënt en met plezier aan je website kunt werken.
 9. Meerdere gegevensbronnen - Gatsby maakt het mogelijk om een willekeurig aantal verschillende gegevensbestanden lokaal te gebruiken en gegevens uit externe bronnen te halen, zoals WordPress, Medium, enzovoort. Met andere woorden, vanuit elke bron met een beschikbare API.
 Dit betekent dat je gegevens van verschillende bronnen kunt combineren en gebruiken op je website.
 
+#### Conclusie
 In het kort, Gatsby biedt een reeks voordelen waardoor het gemakkelijk is om snelle, goed presterende websites te bouwen met een uitstekende ontwikkelaarservaring.
 
 bron: [pagepro](https://pagepro.co/blog/gatsby-pros-and-cons/#pros-of-gatsby-for-developers)
@@ -218,6 +219,9 @@ Deze query neem je vervolgens mee in je code en zet het in een variabele
 ![image](https://github.com/Trisjan/choices-choices-justify-your-tech-stack/assets/74552944/50db7598-5aa4-4d2f-9099-6397b56fe11c)
 
 Ik vind dit best gemakkelijk om te gebruiken want het lijkt net als hoe we het deden bij sveltekit alleen zet je de query in het zelfde bestand en niet in een bestand die server side is.
+
+#### Conclusie
+Het is makkelijk te installeren en op te zetten. Daarnaast is het makkelijk om met data uit de cms te werken en heeft het een user friendly interface voor developers. Ik raad deze headless cms zeker aan als bedrijven nog op zoek zijn naar een nieuwe headless cms.
 
 
 ## Content Management eXperience
